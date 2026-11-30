@@ -27,7 +27,7 @@ image = { version = "0.25.10", default-features = false, features = ["ico", "png
 ab_glyph = { version = "0.2.32", default-features = false, features = ["std"] }  # 字体渲染
 piet-common = "0.8.0" # 图标渲染
 
-tray-icon = "0.26.1"
+tray-icon = "0.27.0"
 tauri-winrt-notification = "0.8.1"
 
 winit = { version = "0.30.13", default-features = false } # "rwh_06", "bytemuck"
